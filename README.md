@@ -147,4 +147,4 @@ Python · Groq (Llama 3.3 70B) · LangGraph · LangChain · MCP (FastMCP) · Pyd
 
 ## Author
 
-**Gurleen Singh Bhatia** · [LinkedIn](#) · [GitHub](#) · gurleensingh1608@gmail.com
+**Gurleen Singh Bhatia** · [LinkedIn](https://www.linkedin.com/in/gurleen-singh-bhatia) · [GitHub](https://github.com/gurleenSingh0701/) · gurleensingh1608@gmail.com
